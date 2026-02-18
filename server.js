@@ -120,7 +120,10 @@ app.get("/api/get-file/:code", (req, res) => {
 /* ===================================================== */
 /* ================= SERVER START ======================= */
 /* ===================================================== */
-app.listen(5000, () => {
-  console.log("🚀 TextDrop Backend Running on Port 5000");
-  console.log(`⏳ Expiry Enabled: ${EXPIRY_HOURS} Hours`);
+const PORT = process.env.PORT || 5000;
+
+app.listen(PORT, () => {
+  console.log(`🚀 Backend Running on Port ${PORT}`);
 });
+
+
